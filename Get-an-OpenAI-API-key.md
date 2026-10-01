@@ -31,8 +31,9 @@ The API is paid in advance. Start small: you can add more any time.
 This caps what can be spent per month, even if your key ever leaked.
 
 1. In **Settings**, open **Limits**.
-2. Set a monthly budget you're comfortable with (for example $10). If there's an option to stop
-   requests when the budget is reached (a *hard limit*), switch it on, and save.
+2. Set a **monthly spend limit** you're comfortable with (for example $10).
+3. Choose to **enforce it as a hard limit**, so requests stop once the limit is reached. Without
+   it, the limit only sends you an alert email and spending carries on. Then save.
 
 ## 4. Create the API key
 
