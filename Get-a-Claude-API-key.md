@@ -34,7 +34,7 @@ This caps what can ever be spent per month, even if your key ever leaked.
 
 1. Open **Settings › API keys** ([direct link](https://platform.claude.com/settings/keys)).
 2. Click **Create key**.
-3. Give it a name you'll recognise, for example `Recall`.
+3. Give it a name you'll recognize, for example `Recall`.
 4. Choose an **expiration**, for example 90 days. After that date the key stops working, and you
    simply make a new one. Recall reminds you before it happens.
 5. If you're asked for a *Linked account*, choose yourself.

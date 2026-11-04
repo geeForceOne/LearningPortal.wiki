@@ -30,16 +30,18 @@ The API is paid in advance. Start small: you can add more any time.
 
 This caps what can be spent per month, even if your key ever leaked.
 
-1. In **Settings**, open **Limits**.
-2. Set a **monthly spend limit** you're comfortable with (for example $10).
-3. Choose to **enforce it as a hard limit**, so requests stop once the limit is reached. Without
-   it, the limit only sends you an alert email and spending carries on. Then save.
+1. In **Settings**, open **Limits**
+   ([direct link](https://platform.openai.com/settings/organization/limits)).
+2. Under **Spend**, click **Edit spend limit** and enter a **monthly spend limit** you're
+   comfortable with (for example $10).
+3. Turn on **Enforce a hard limit**, so requests stop once the limit is reached. Without it, the
+   limit only sends you an alert and spending carries on. Then click **Save**.
 
 ## 4. Create the API key
 
 1. Open **Settings › API keys** ([direct link](https://platform.openai.com/api-keys)).
 2. Click **Create new secret key**.
-3. Give it a name you'll recognise, for example `Recall`. Leave the project as it is (*Default
+3. Give it a name you'll recognize, for example `Recall`. Leave the project as it is (*Default
    project*) and permissions on *All*.
 4. If you're offered an **expiration**, choose one, for example 90 days. After that date the key
    stops working, and you simply make a new one. Recall reminds you before it happens.
