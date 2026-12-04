@@ -21,10 +21,11 @@ You're now on the Platform.
 The API is paid in advance. Start small: you can add more any time.
 
 1. Click the **gear icon (Settings)** and open **Billing**
-   ([direct link](https://platform.openai.com/settings/organization/billing/overview)).
-2. Click **Add payment details**, enter your card, then **Add to credit balance** and buy credit,
-   for example **$5 or $10**.
-3. Leave *automatic recharge* switched off. Then you're never charged more than you chose to buy.
+   ([direct link](https://platform.openai.com/settings/organization/billing)).
+2. Click **Add payment details**, enter your card, then **Buy credits** (or **Add to credit
+   balance**) and buy credit, for example **$5 or $10**.
+3. Switch **auto-reload** off: it's on by default during setup. Then you're never charged more than
+   you chose to buy.
 
 ## 3. Set a spending limit
 
